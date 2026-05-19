@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PeltFit - Premium Fitness Apparel and Accessories">
+    <title>PeltFit</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/overflow-list.css">
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Condensed:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body class="page-width-wide card-hover-effect-none">
+    <!-- Skip to Content Link -->
+    <a class="skip-to-content-link button-secondary" href="#MainContent">
+        Skip to content
+    </a>
+
+    <!-- Header Group -->
+    <div id="header-group">
+        <!-- Announcement Bar -->
+        <aside class="announcement-bar spacing-style section section--page-width color-scheme-5">
+            <announcement-bar-component class="announcement-bar__slider">
+                <div class="announcement-bar__message">
+                    <p>Welcome to PeltFit - Your Premium Fitness Destination</p>
+                </div>
+            </announcement-bar-component>
+        </aside>
+
+        <!-- Header -->
+        <header class="header-wrapper">
+            <div class="header-section">
+                <!-- Logo -->
+                <div class="header__logo">
+                    <a href="/" class="header__logo-link">
+                        <img src="images/logo.png" alt="PeltFit Logo" class="header__logo-image">
+                    </a>
+                </div>
+                
+                <!-- Navigation -->
+                <nav class="header__navigation">
+                    <ul class="header__menu">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- Header Icons -->
+                <div class="header__icons">
+                    <button class="header__icon-btn" aria-label="Search">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </button>
+                    <button class="header__icon-btn" aria-label="Account">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </button>
+                    <button class="header__icon-btn header__cart-btn" aria-label="Cart">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="8" cy="21" r="1"></circle>
+                            <circle cx="19" cy="21" r="1"></circle>
+                            <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
+                        </svg>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+    </div>
+
+    <!-- Main Content -->
+    <main id="MainContent">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-background">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">Elevate Your Fitness Journey</h1>
+                <p class="hero-subtitle">Premium quality apparel and accessories for serious athletes</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">Shop Now</a>
+                    <a href="#collections" class="btn btn-secondary">View Collections</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products Section -->
+        <section class="featured-products section-spacing">
+            <div class="container">
+                <h2 class="section-title">Featured Products</h2>
+                <div class="products-grid">
+                    <!-- Product Card 1 -->
+                    <div class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="https://cdn.shopify.com/static/themes/horizon/placeholders/product-ball.png" alt="Product Image" class="product-card__image">
+                            <div class="product-card__badges">
+                                <span class="badge badge-new">New</span>
+                            </div>
+                        </div>
+                        <div class="product-card__info">
+                            <h3 class="product-card__title">Performance Training Shirt</h3>
+                            <div class="product-card__price">
+                                <span class="price">$49.99</span>
+                            </div>
+                            <button class="btn btn-add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="https://cdn.shopify.com/static/themes/horizon/placeholders/product-cone.png" alt="Product Image" class="product-card__image">
+                            <div class="product-card__badges">
+                                <span class="badge badge-sale">Sale</span>
+                            </div>
+                        </div>
+                        <div class="product-card__info">
+                            <h3 class="product-card__title">Athletic Compression Shorts</h3>
+                            <div class="product-card__price">
+                                <span class="price">$39.99</span>
+                                <span class="price-compare">$59.99</span>
+                            </div>
+                            <button class="btn btn-add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="https://cdn.shopify.com/static/themes/horizon/placeholders/product-cube.png" alt="Product Image" class="product-card__image">
+                        </div>
+                        <div class="product-card__info">
+                            <h3 class="product-card__title">Pro Fitness Hoodie</h3>
+                            <div class="product-card__price">
+                                <span class="price">$79.99</span>
+                            </div>
+                            <button class="btn btn-add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 4 -->
+                    <div class="product-card">
+                        <div class="product-card__image-wrapper">
+                            <img src="https://cdn.shopify.com/static/themes/horizon/placeholders/general-1.png" alt="Product Image" class="product-card__image">
+                        </div>
+                        <div class="product-card__info">
+                            <h3 class="product-card__title">Training Gloves</h3>
+                            <div class="product-card__price">
+                                <span class="price">$29.99</span>
+                            </div>
+                            <button class="btn btn-add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collections Section -->
+        <section class="collections-section section-spacing">
+            <div class="container">
+                <h2 class="section-title">Shop by Category</h2>
+                <div class="collections-grid">
+                    <div class="collection-card">
+                        <div class="collection-card__image">
+                            <img src="https://cdn.shopify.com/static/themes/horizon/placeholders/general-2.png" alt="Men's Collection">
+                        </div>
+                        <div class="collection-card__content">
+                            <h3>Men's Collection</h3>
+                            <a href="#" class="collection-link">Shop Now →</a>
+                        </div>
+                    </div>
+                    <div class="collection-card">
+                        <div class="collection-card__image">
+                            <img src="https://cdn.shopify.com/static/themes/horizon/placeholders/general-3.png" alt="Women's Collection">
+                        </div>
+                        <div class="collection-card__content">
+                            <h3>Women's Collection</h3>
+                            <a href="#" class="collection-link">Shop Now →</a>
+                        </div>
+                    </div>
+                    <div class="collection-card">
+                        <div class="collection-card__image">
+                            <img src="https://cdn.shopify.com/static/themes/horizon/placeholders/general-4.png" alt="Accessories">
+                        </div>
+                        <div class="collection-card__content">
+                            <h3>Accessories</h3>
+                            <a href="#" class="collection-link">Shop Now →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section section-spacing">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="1" y="3" width="15" height="13"></rect>
+                                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                            </svg>
+                        </div>
+                        <h3>Free Shipping</h3>
+                        <p>On orders over $100</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                                <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                            </svg>
+                        </div>
+                        <h3>Premium Quality</h3>
+                        <p>Made with the finest materials</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="23 4 23 10 17 10"></polyline>
+                                <polyline points="1 20 1 14 7 14"></polyline>
+                                <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+                            </svg>
+                        </div>
+                        <h3>Easy Returns</h3>
+                        <p>30-day return policy</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <h3>24/7 Support</h3>
+                        <p>Always here to help</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter-section section-spacing">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2>Join Our Community</h2>
+                    <p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required class="newsletter-input">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>About PeltFit</h4>
+                    <p>We're dedicated to providing premium fitness apparel and accessories for athletes who demand the best.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#shipping">Shipping Info</a></li>
+                        <li><a href="#returns">Returns</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PeltFit. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/critical.js"></script>
+    <script src="js/component.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
